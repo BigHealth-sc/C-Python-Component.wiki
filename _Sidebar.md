@@ -1,5 +1,5 @@
 # HomePage
-# Platform# 
+# Platform
 # Build Software
 # Usage
 # FAQ
